@@ -4,4 +4,5 @@
 
 ---
 
-# Física Computacional Leonardo A. Ferreira
+# Física Computacional 
+## Leonardo A. Ferreira
