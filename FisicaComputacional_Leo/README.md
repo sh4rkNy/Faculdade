@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://gifvalley.nekoweb.org/imgs/blinkies/mycomputerneversleeps.gif" width="300" alt="GIF">
+  <img src="https://gifvalley.nekoweb.org/imgs/blinkies/mycomputerneversleeps.gif" width="550" alt="GIF">
 </p>
 
 ---
