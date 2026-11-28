@@ -1,129 +1,181 @@
-#Equações Diferenciais Ordinárias (EDO)
+# Equações Diferenciais Ordinárias (EDO)
 
-> [!IMPORTANT]
-> **Para complementar as notas de aula com mais exemplos (Leitura Recomendada), utilizar o livro EQUAÇÕES DIFERENCIAIS, R. Kent Nagle, Edward B. Saff, Arthur David Snider. Oitava edição. Editora Pearson.**
+> [!IMPORTANTE]
+> **Para complementar as notas de aula com mais exemplos (Leitura recomendada), utilizar o livro EQUAÇÕES DIFERENCIAIS, R. Kent Nagle, Edward B. Saff, Arthur David Snider. Oitava edição. Editora Pearson.**
 
 ---
 
 ## Conteúdo 01-03
 
-### Leitura Recomendada
+### Leitura recomendada
 | Páginas | Tópico |
 | :--- | :--- |
-| **1, 2, 3** | Exemplos de equações diferenciais ordinárias |
+| **1-3** | Exemplos de equações diferenciais ordinárias |
 | **4** | Definição de EDO linear |
-| **5  a 11** | Soluções e problemas de valor inicial |
-| **28 a 33** | Equações de primeira ordem a variáveis separáveis |
+| **5-11** | Soluções e problemas de valor inicial |
+| **28-33** | Equações de primeira ordem a variáveis separáveis |
   
 ### Vídeos de apoio
-- [ ][Vídeo 01](https://www.youtube.com/watch?v=OuHY1IsIwm0)
-- [ ][Vídeo 02](https://www.youtube.com/watch?v=9MZrxDlZ-rY)
-- [ ][Vídeo 03](https://www.youtube.com/watch?v=9Ol73bl58io)
-- [ ][Vídeo 04](https://www.youtube.com/watch?v=Ntgfo2uO84s)
-- [ ][Vídeo 05](https://www.youtube.com/watch?v=BQAMpE6-qb0)
-- [ ][Vídeo 06](https://www.youtube.com/watch?v=45Vg_lGlUYk)
-- [ ][Vídeo 07](https://www.youtube.com/watch?v=w9Wihq3vPx0)
-- [ ][Vídeo 08](https://www.youtube.com/watch?v=f37KFRvM9yE)
-- [ ][Vídeo 09](https://www.youtube.com/watch?v=AOuwxqUUGA0)
-- [ ][Vídeo 10](https://www.youtube.com/watch?v=AOuwxqUUGA0)
+- [ ] [Vídeo 01](https://www.youtube.com/watch?v=OuHY1IsIwm0)
+- [ ] [Vídeo 02](https://www.youtube.com/watch?v=9MZrxDlZ-rY)
+- [ ] [Vídeo 03](https://www.youtube.com/watch?v=9Ol73bl58io)
+- [ ] [Vídeo 04](https://www.youtube.com/watch?v=Ntgfo2uO84s)
+- [ ] [Vídeo 05](https://www.youtube.com/watch?v=BQAMpE6-qb0)
+- [ ] [Vídeo 06](https://www.youtube.com/watch?v=45Vg_lGlUYk)
+- [ ] [Vídeo 07](https://www.youtube.com/watch?v=w9Wihq3vPx0)
+- [ ] [Vídeo 08](https://www.youtube.com/watch?v=f37KFRvM9yE)
+- [ ] [Vídeo 09](https://www.youtube.com/watch?v=AOuwxqUUGA0)
+- [ ] [Vídeo 10](https://www.youtube.com/watch?v=AOuwxqUUGA0)
     
 ---
 
 ## Conteúdo 04-06
 
-### Leitura Recomendada
+### Leitura recomendada
 | Páginas | Tópico |
 | :--- | :--- |
-| **35 a 40 | Equações de primeira ordem lineares |
-| **43 a 48** | Equações de primeira ordem exatas |
-| **50 a 52** | Fatores integrantes especiais |
-| **56 a 57** | Equações de Bernoulli |
-| 66 a 93 | Aplicações de equações de primeira ordem |
+| **35-40 | Equações de primeira ordem lineares |
+| **43-48** | Equações de primeira ordem exatas |
+| **50-52** | Fatores integrantes especiais |
+| **56-57** | Equações de Bernoulli |
+| 66-93 | Aplicações de equações de primeira ordem |
 
 ### Vídeos de apoio
-- [ ][Vídeo 01](https://www.youtube.com/watch?v=7rMzRmSrDjE)
-- [ ][Vídeo 02](https://www.youtube.com/watch?v=CcwP6SaDays)
-- [ ][Vídeo 03](https://www.youtube.com/watch?v=QpdsBzRfygo)
-- [ ][Vídeo 04](https://www.youtube.com/watch?v=9l07CFSTvEo)
-- [ ][Vídeo 05](https://www.youtube.com/watch?v=77InaL_p018)
-- [ ][Vídeo 06](https://www.youtube.com/watch?v=km0bW5mIFcM)
-- [ ][Vídeo 07](https://www.youtube.com/watch?v=IqA6XSIBJco)
-- [ ][Vídeo 08](https://www.youtube.com/watch?v=ZXCZZ-noBqc)
-- [ ][Vídeo 09](https://www.youtube.com/watch?v=miBX-1OJU2Q)
-- [ ][Vídeo 10](https://www.youtube.com/watch?v=TQYspIn7YLI)
-- [ ][vídeo 11](https://www.youtube.com/watch?v=Kgqy7Td4R7A)
+- [ ] [Vídeo 01](https://www.youtube.com/watch?v=7rMzRmSrDjE)
+- [ ] [Vídeo 02](https://www.youtube.com/watch?v=CcwP6SaDays)
+- [ ] [Vídeo 03](https://www.youtube.com/watch?v=QpdsBzRfygo)
+- [ ] [Vídeo 04](https://www.youtube.com/watch?v=9l07CFSTvEo)
+- [ ] [Vídeo 05](https://www.youtube.com/watch?v=77InaL_p018)
+- [ ] [Vídeo 06](https://www.youtube.com/watch?v=km0bW5mIFcM)
+- [ ] [Vídeo 07](https://www.youtube.com/watch?v=IqA6XSIBJco)
+- [ ] [Vídeo 08](https://www.youtube.com/watch?v=ZXCZZ-noBqc)
+- [ ] [Vídeo 09](https://www.youtube.com/watch?v=miBX-1OJU2Q)
+- [ ] [Vídeo 10](https://www.youtube.com/watch?v=TQYspIn7YLI)
+- [ ] [vídeo 11](https://www.youtube.com/watch?v=Kgqy7Td4R7A)
 
 ---
 
 ## Conteúdo 07-08
 
-### Leitura Recomendada
+### Leitura recomendada
 | Páginas | Tópico |
 | :--- | :--- |
-| **110 a 115** | Introdução: o oscilador do tipo massa-mola |
-| **115 a 120** | Equações lineares homogêneas: a solução geral |
-| **122 a 125** | Equações auxiliares com raízes complexas |
+| **110-115** | Introdução: o oscilador do tipo massa-mola |
+| **115-120** | Equações lineares homogêneas: a solução geral |
+| **122-125** | Equações auxiliares com raízes complexas |
 
 ### Vídeos de apoio
-- [ ][Vídeo 01](https://www.youtube.com/watch?v=uUcTYJQMv94)
-- [ ][Vídeo 02](https://www.youtube.com/watch?v=J846pthUstw)
-- [ ][Vídeo 03](https://www.youtube.com/watch?v=4EV40go83iA)
-- [ ][Vídeo 04](https://www.youtube.com/watch?v=beqcwRLdlDI)
-- [ ][Vídeo 05](https://www.youtube.com/watch?v=MdkkgUbJZJs)
+- [ ] [Vídeo 01](https://www.youtube.com/watch?v=uUcTYJQMv94)
+- [ ] [Vídeo 02](https://www.youtube.com/watch?v=J846pthUstw)
+- [ ] [Vídeo 03](https://www.youtube.com/watch?v=4EV40go83iA)
+- [ ] [Vídeo 04](https://www.youtube.com/watch?v=beqcwRLdlDI)
+- [ ] [Vídeo 05](https://www.youtube.com/watch?v=MdkkgUbJZJs)
 
 ---
 
 ## Conteúdos 09-10
 
-### Leitura Recomendada
+### Leitura recomendada
 | Páginas | Tópico |
 | :--- | :--- |
-| **130 a 136** | Equações não homogêneas: o método dos coeficientes indeterminados |
-| **143 a 146** | Variação dos Parâmetros |
-| **163 a 171** | Uma olhada mais de perto nas vibrações mecânicas livres |
+| **130-136** | Equações não homogêneas: o método dos coeficientes indeterminados |
+| **143-146** | Variação dos Parâmetros |
+| **163-171** | Uma olhada mais de perto nas vibrações mecânicas livres |
 
 ### Vídeos de apoio
-- [ ][Vídeo 01](https://www.youtube.com/watch?v=yX6WwpC3brk)
-- [ ][Vídeo 02](https://www.youtube.com/watch?v=HHqIPynPJ3M)
-- [ ][Vídeo 03](https://www.youtube.com/watch?v=4eEtByoDPT4)
-- [ ][Vídeo 04](https://www.youtube.com/watch?v=uEZpC5QCb4k)
-- [ ][Vídeo 05](https://www.youtube.com/watch?v=3hL_OuZQSws)
-- [ ][Vídeo 06](https://www.youtube.com/watch?v=O1PkuSrX1og)
-- [ ][Vídeo 07](https://www.youtube.com/watch?v=XyGaJvBdKYc)
-- [ ][Vídeo 08](https://www.youtube.com/watch?v=36k0y6w2e7c)
+- [ ] [Vídeo 01](https://www.youtube.com/watch?v=yX6WwpC3brk)
+- [ ] [Vídeo 02](https://www.youtube.com/watch?v=HHqIPynPJ3M)
+- [ ] [Vídeo 03](https://www.youtube.com/watch?v=4eEtByoDPT4)
+- [ ] [Vídeo 04](https://www.youtube.com/watch?v=uEZpC5QCb4k)
+- [ ] [Vídeo 05](https://www.youtube.com/watch?v=3hL_OuZQSws)
+- [ ] [Vídeo 06](https://www.youtube.com/watch?v=O1PkuSrX1og)
+- [ ] [Vídeo 07](https://www.youtube.com/watch?v=XyGaJvBdKYc)
+- [ ] [Vídeo 08](https://www.youtube.com/watch?v=36k0y6w2e7c)
 
 ---
 
 ## Conteúdos 11-13
 
-### Leitura Recomendada
+### Leitura recomendada
 | Páginas | Tópico |
 | :--- | :--- |
-| 272 a 285 | Capítulo 07 (7.1, 7.2, 7.3) |
+| 272-285 | Capítulo 07 (7.1, 7.2, 7.3) |
 
 ### Vídeos de apoio
-- [ ][Vídeo 01](https://www.youtube.com/watch?v=xtL8PBlPsT4)
-- [ ][Vídeo 02](https://www.youtube.com/watch?v=k7nktfGt3zU)
-- [ ][Vídeo 03](https://www.youtube.com/watch?v=3qiz8g72ndE)
-- [ ][Vídeo 04](https://www.youtube.com/watch?v=XbIFUIS3PbE&feature=youtu.be)
-- [ ][Vídeo 05](https://www.youtube.com/watch?v=M2o6L-Yx8Gk)
-- [ ][Vídeo 06](https://www.youtube.com/watch?v=LyrRKJQAotU)
+- [ ] [Vídeo 01](https://www.youtube.com/watch?v=xtL8PBlPsT4)
+- [ ] [Vídeo 02](https://www.youtube.com/watch?v=k7nktfGt3zU)
+- [ ] [Vídeo 03](https://www.youtube.com/watch?v=3qiz8g72ndE)
+- [ ] [Vídeo 04](https://www.youtube.com/watch?v=XbIFUIS3PbE&feature=youtu.be)
+- [ ] [Vídeo 05](https://www.youtube.com/watch?v=M2o6L-Yx8Gk)
+- [ ] [Vídeo 06](https://www.youtube.com/watch?v=LyrRKJQAotU)
 
 ---
 
 ## Conteúdos 14-15
 
-### Leitura Recomendada
+### Leitura recomendada
 | Páginas | Tópico |
 | :--- | :--- |
-| **287  a 294** | Transformada de Laplace Inversa |
+| **287-294** | Transformada de Laplace Inversa |
 
-> [!NOTE]
+> [!OBSERVAÇÃO]
 > As páginas 290 a 294 trazem uma revisão de frações parciais. **Importante relembrar.**
 
 ### Vídeos de apoio
-- [ ][Vídeo 01]()
-- [ ][Vídeo 02]()
-- [ ][Vídeo 03]()
-- [ ][Vídeo 04]()
-- [ ][Vídeo 05]()
+- [ ] [Vídeo 01](https://www.youtube.com/watch?v=AglKf17XnQI)
+- [ ] [Vídeo 02](https://www.youtube.com/watch?v=49KC-fMEGpU)
+- [ ] [Vídeo 03](https://www.youtube.com/watch?v=1SR4V9u8BXs)
+- [ ] [Vídeo 04](https://www.youtube.com/watch?v=kuIEolhBZYM)
+- [ ] [Vídeo 05](https://www.youtube.com/watch?v=QGvw0zTt4EA)
+
+---
+
+## Conteúdos 16-17
+
+### Leitura recomendada
+| Páginas | Tópico |
+| :--- | :--- |
+| **303-310** | Transformadas de funções descontínuas e periódicas |
+| **313-319** | Convolução|
+
+## Vídeos de apoio
+- [ ] [Vídeo 01](https://www.youtube.com/watch?v=vN9VmOzT-LU)
+- [ ] [Vídeo 02](https://www.youtube.com/watch?v=d9HvZNoWNhs)
+- [ ] [Vídeo 03](https://www.youtube.com/watch?v=4o0RMyDcW8U)
+- [ ] [Vídeo 04](https://www.youtube.com/watch?v=P9FzQcJ9Bx0)
+- [ ] [Vídeo 05](https://www.youtube.com/watch?v=L1JM916PTUg)
+
+---
+
+## Conteúdos 18-19
+
+### Leitura recomendada
+| Páginas | Tópico |
+| :--- | :--- |
+| 296-302 | Resolvendo problemas de valor inicial |
+
+### Vídeos de apoio
+- [ ] [Vídeo 01](https://www.youtube.com/watch?v=ReSvVoyxU-A)
+- [ ] [Vídeo 02](https://www.youtube.com/watch?v=5kit2PwflK8)
+- [ ] [Vídeo 03](https://www.youtube.com/watch?v=6DHNVPPOq-4)
+- [ ] [Vídeo 04](https://www.youtube.com/watch?v=ajUo-f9IdZQ)
+
+---
+
+## Conteúdos 20-21
+
+### Leitura recomendada
+| Páginas | Tópico |
+| :--- | :--- |
+| 451-454 | Introdução: Um modelo para o fluxo do calor |
+| 454-461 | Método de Separação de Variáveis |
+
+## Vídeos de apoio
+- [ ] [Vídeo 01](https://www.youtube.com/watch?v=sSOQOJKgLnU)
+- [ ] [Vídeo 02](https://www.youtube.com/watch?v=adN81JVF1ps)
+- [ ] [Vídeo 03](https://www.youtube.com/watch?v=pg31k87LxjI)
+- [ ] [Vídeo 04](https://www.youtube.com/watch?v=6lKnpyJRYFg)
+
+<p align="center">
+  <img src="https://64.media.tumblr.com/6f5de6806f7b2edc4bfa0238b8c78099/e32854c322fabf64-2d/s100x200/5a8b167dd021160e20911ed0af415cd86edde183.gifv" width="300" alt="GIF">
+</p>
