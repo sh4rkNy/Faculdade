@@ -4,5 +4,4 @@
 
 ---
 
-# Física Computacional
-***Leonardo A. Ferreira***
+# Física Computacional <small>— Prof. Leonardo A. Ferreira</small>
