@@ -1,4 +1,4 @@
-# Equações Diferenciais Ordinárias (EDO)
+# Equações Diferenciais Ordinárias (EDO) Fabiana Cezaro
 
 > [!IMPORTANT]
 > **Para complementar as notas de aula com mais exemplos (Leitura recomendada), utilizar o livro EQUAÇÕES DIFERENCIAIS, R. Kent Nagle, Edward B. Saff, Arthur David Snider. Oitava edição. Editora Pearson.**
