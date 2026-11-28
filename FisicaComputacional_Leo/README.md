@@ -4,5 +4,5 @@
 
 ---
 
-<h1>Física Computacional</h1>
-<h2>Leonardo A. Ferreira</h2>
+# Física Computacional
+***Leonardo A. Ferreira***
