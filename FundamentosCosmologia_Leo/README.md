@@ -4,7 +4,7 @@
 
 ---
 
-# Fundamentos da Cosmologia Leonardo A. Ferreira
+# ¡ Fundamentos da Cosmologia ! <sub>Leonardo A. Ferreira</sub>
 
 separação
 <p align="center">
