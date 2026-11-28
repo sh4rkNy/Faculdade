@@ -1,4 +1,10 @@
-# Equações Diferenciais Ordinárias (EDO) Fabiana Cezaro
+<p align="center">
+  <img src="https://64.media.tumblr.com/6f5de6806f7b2edc4bfa0238b8c78099/e32854c322fabf64-2d/s100x200/5a8b167dd021160e20911ed0af415cd86edde183.gifv" width="450" alt="GIF">
+</p>
+
+---
+
+# ¡ Equações Diferenciais Ordinárias (EDO) ! <sub> Fabiana Cezaro </sub>
 
 > [!IMPORTANT]
 > **Para complementar as notas de aula com mais exemplos (Leitura recomendada), utilizar o livro EQUAÇÕES DIFERENCIAIS, R. Kent Nagle, Edward B. Saff, Arthur David Snider. Oitava edição. Editora Pearson.**
@@ -177,7 +183,3 @@
 - [ ] [Vídeo 04](https://www.youtube.com/watch?v=6lKnpyJRYFg)
 
 ---
-
-<p align="center">
-  <img src="https://64.media.tumblr.com/6f5de6806f7b2edc4bfa0238b8c78099/e32854c322fabf64-2d/s100x200/5a8b167dd021160e20911ed0af415cd86edde183.gifv" width="450" alt="GIF">
-</p>
