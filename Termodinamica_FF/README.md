@@ -2,8 +2,7 @@
   <img src="https://gifvalley.nekoweb.org/imgs/blinkies/caution.gif" width="500" alt="GIF">
 </p>
 
-# Termodinâmica 
-<sub>Fabrício Ferrari</sub>
+# ¡ Termodinâmica ! <sub> Fabrício Ferrari</sub>
 
 > [!IMPORTANT]
 > Os materiais dispostos abaixo são adicionais e/ou complementares, eles não cobrem a totalidade do que será discutido em aula nem substituem as mesmas.
