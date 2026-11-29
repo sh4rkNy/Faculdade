@@ -22,4 +22,6 @@
 - [ ] [Vídeo 12](https://www.youtube.com/watch?v=u4hoSBxTw4s&t=1s)
 - [ ] [Vídeo 13](https://www.youtube.com/watch?v=XDeB--MojIA&t=2s)
 
----
+<p align="center">
+  <img src="https://pixelsafari.neocities.org/favicon/food/drink/coffee21.gif" width="900" alt="GIF">
+</p>
