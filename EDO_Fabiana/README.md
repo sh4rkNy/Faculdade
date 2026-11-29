@@ -61,7 +61,9 @@
 - [ ] [Vídeo 10](https://www.youtube.com/watch?v=TQYspIn7YLI)
 - [ ] [vídeo 11](https://www.youtube.com/watch?v=Kgqy7Td4R7A)
 
----
+<p align="center">
+  <img src="https://pixelsafari.neocities.org/dividers/misc/yellow/smileys.gif" width="700" alt="GIF">
+</p>
 
 ## Conteúdo 07-08
 
@@ -79,7 +81,9 @@
 - [ ] [Vídeo 04](https://www.youtube.com/watch?v=beqcwRLdlDI)
 - [ ] [Vídeo 05](https://www.youtube.com/watch?v=MdkkgUbJZJs)
 
----
+<p align="center">
+  <img src="https://pixelsafari.neocities.org/dividers/misc/yellow/smileys.gif" width="700" alt="GIF">
+</p>
 
 ## Conteúdos 09-10
 
@@ -100,7 +104,9 @@
 - [ ] [Vídeo 07](https://www.youtube.com/watch?v=XyGaJvBdKYc)
 - [ ] [Vídeo 08](https://www.youtube.com/watch?v=36k0y6w2e7c)
 
----
+<p align="center">
+  <img src="https://pixelsafari.neocities.org/dividers/misc/yellow/smileys.gif" width="700" alt="GIF">
+</p>
 
 ## Conteúdos 11-13
 
@@ -117,7 +123,9 @@
 - [ ] [Vídeo 05](https://www.youtube.com/watch?v=M2o6L-Yx8Gk)
 - [ ] [Vídeo 06](https://www.youtube.com/watch?v=LyrRKJQAotU)
 
----
+<p align="center">
+  <img src="https://pixelsafari.neocities.org/dividers/misc/yellow/smileys.gif" width="700" alt="GIF">
+</p>
 
 ## Conteúdos 14-15
 
@@ -136,7 +144,9 @@
 - [ ] [Vídeo 04](https://www.youtube.com/watch?v=kuIEolhBZYM)
 - [ ] [Vídeo 05](https://www.youtube.com/watch?v=QGvw0zTt4EA)
 
----
+<p align="center">
+  <img src="https://pixelsafari.neocities.org/dividers/misc/yellow/smileys.gif" width="700" alt="GIF">
+</p>
 
 ## Conteúdos 16-17
 
@@ -153,7 +163,9 @@
 - [ ] [Vídeo 04](https://www.youtube.com/watch?v=P9FzQcJ9Bx0)
 - [ ] [Vídeo 05](https://www.youtube.com/watch?v=L1JM916PTUg)
 
----
+<p align="center">
+  <img src="https://pixelsafari.neocities.org/dividers/misc/yellow/smileys.gif" width="700" alt="GIF">
+</p>
 
 ## Conteúdos 18-19
 
@@ -168,7 +180,9 @@
 - [ ] [Vídeo 03](https://www.youtube.com/watch?v=6DHNVPPOq-4)
 - [ ] [Vídeo 04](https://www.youtube.com/watch?v=ajUo-f9IdZQ)
 
----
+<p align="center">
+  <img src="https://pixelsafari.neocities.org/dividers/misc/yellow/smileys.gif" width="700" alt="GIF">
+</p>
 
 ## Conteúdos 20-21
 
@@ -184,4 +198,7 @@
 - [ ] [Vídeo 03](https://www.youtube.com/watch?v=pg31k87LxjI)
 - [ ] [Vídeo 04](https://www.youtube.com/watch?v=6lKnpyJRYFg)
 
----
+
+<p align="center">
+  <img src="https://pixelsafari.neocities.org/dividers/misc/yellow/smileys.gif" width="700" alt="GIF">
+</p>
