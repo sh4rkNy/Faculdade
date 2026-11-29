@@ -32,8 +32,10 @@
 - [ ] [Vídeo 08](https://www.youtube.com/watch?v=f37KFRvM9yE)
 - [ ] [Vídeo 09](https://www.youtube.com/watch?v=AOuwxqUUGA0)
 - [ ] [Vídeo 10](https://www.youtube.com/watch?v=AOuwxqUUGA0)
-    
----
+
+<p align="center">
+  <img src="https://pixelsafari.neocities.org/dividers/misc/yellow/smileys.gif" width="400" alt="GIF">
+</p>
 
 ## Conteúdo 04-06
 
