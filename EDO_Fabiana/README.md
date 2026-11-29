@@ -34,7 +34,7 @@
 - [ ] [Vídeo 10](https://www.youtube.com/watch?v=AOuwxqUUGA0)
 
 <p align="center">
-  <img src="https://pixelsafari.neocities.org/dividers/misc/yellow/smileys.gif" width="400" alt="GIF">
+  <img src="https://pixelsafari.neocities.org/dividers/misc/yellow/smileys.gif" width="500" alt="GIF">
 </p>
 
 ## Conteúdo 04-06
