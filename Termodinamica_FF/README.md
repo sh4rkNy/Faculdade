@@ -23,5 +23,5 @@
 - [ ] [Vídeo 13](https://www.youtube.com/watch?v=XDeB--MojIA&t=2s)
 
 <p align="center">
-  <img src="https://pixelsafari.neocities.org/favicon/food/drink/coffee21.gif" width="600" alt="GIF">
+  <img src="https://pixelsafari.neocities.org/favicon/food/drink/coffee21.gif" width="300" alt="GIF">
 </p>
