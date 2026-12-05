@@ -11,7 +11,7 @@ Aqui serão encontrados materiais de AVA'S roubados + o meu próprio AVA
 ## Links !
 
 <img src="https://rachychel.neocities.org/gifs/favicons/starpinkblue.gif" height="18"> &nbsp; [Neocities](https://nyel-ipynb.neocities.org/)<br>
-<img src="https://rachychel.neocities.org/gifs/vgs/pkmncrystal/s39.gif" height="20"> &nbsp; [Biblioteca Virtual](https://servicos.furg.br/servicos/bibliotecas/)<br>
+<img src="https://rachychel.neocities.org/gifs/vgs/pkmncrystal/s39.gif" height="25"> &nbsp; [Biblioteca Virtual](https://servicos.furg.br/servicos/bibliotecas/)<br>
 <img src="https://pixelsafari.neocities.org/favicon/animals/cat/cat52.gif" height="18"> &nbsp; [Estugram](https://app.estugram.com/)
 
 > [!TIP]
